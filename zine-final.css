@@ -184,15 +184,6 @@ main h2.glitch-soft{
 
 /* ---- HANDWRITTEN ANNOTATIONS ----------------------------------------- */
 .shows-featured{ position:relative; }
-.shows-featured::after{
-  content:"don't miss this!!";
-  position:absolute; top:-10px; right:6%;
-  font-family:'Permanent Marker', cursive;
-  font-size:clamp(18px,2.4vw,26px);
-  color:var(--zine-pink);
-  transform:rotate(-5deg);
-  pointer-events:none;
-}
 .about-scrawl{
   font-family:'Permanent Marker', cursive;
   font-size:clamp(16px,2vw,22px);
