@@ -58,6 +58,15 @@ const VENUES = {
     },
     sameAs: 'https://www.google.com/maps/search/6133+University+Blvd+Vancouver+BC'
   },
+  'Red Gate Arts Society': {
+    address: {
+      streetAddress: '1965 Main Street',
+      addressLocality: 'Vancouver',
+      addressRegion: 'BC',
+      addressCountry: 'CA'
+    },
+    sameAs: 'https://www.google.com/maps/search/1965+Main+Street+Vancouver+BC'
+  },
   "Bully's Studios": {
     address: {
       streetAddress: '67 6th Street',
